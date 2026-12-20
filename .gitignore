@@ -1,0 +1,16 @@
+# Build output (run build.ps1)
+/obj/
+/bin/
+*.exe
+*.pdb
+
+# Editors and OS
+.vs/
+.vscode/
+.idea/
+*.user
+Thumbs.db
+Desktop.ini
+
+# Local Claude Code settings
+.claude/settings.local.json
